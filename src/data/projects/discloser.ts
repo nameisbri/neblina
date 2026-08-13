@@ -8,7 +8,7 @@ export const discloserProject: FlagshipProject = {
   projectType: 'Product design · Mobile development',
   tagline: 'Share your status. Protect your identity.',
   description:
-    'A privacy-first iOS app that makes sharing health information feel safe and stigma-free. Upload a document, verify the results, and share with a link or QR code. No accounts exchanged, no awkward conversations.',
+    'A privacy-first iOS app that makes sharing health information feel safe and stigma-free. Upload a document, verify the results, and share with a link or QR code. No names exchanged, no awkward conversations.',
   status: 'beta',
   statusLabel: 'Build 17',
   theme: {

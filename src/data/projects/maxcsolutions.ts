@@ -9,7 +9,7 @@ export const maxcsolutionsProject: StandardProject = {
   tagline: 'Pool care, built to book.',
   client: 'Maxc Solutions Inc.',
   description:
-    'Website and custom CMS for a certified pool leak-detection specialist serving the Greater Toronto and Hamilton area. The site leads with their real edge, finding leaks without guesswork, and points every section toward a quote. A custom CMS lets the client update content without a developer, and a full analytics and local-search setup (Google Business Profile, GA4, Search Console, and PostHog) shows where the leads come from.',
+    'Website and custom CMS for a certified pool leak-detection specialist serving the Greater Toronto and Hamilton area. The site leads with their real edge, finding leaks without guesswork, and points every section toward a quote. A custom CMS lets the client update content on their own, and a full analytics and local-search setup (Google Business Profile, GA4, Search Console, and PostHog) shows where the leads come from.',
   status: 'live',
   statusLabel: 'Live',
   links: [

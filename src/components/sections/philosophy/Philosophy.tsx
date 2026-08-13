@@ -31,7 +31,7 @@ export function Philosophy() {
 
           <ScrollReveal delay={0.1}>
             <p className="text-text-secondary text-base lg:text-lg leading-relaxed max-w-xl">
-              We handle strategy, design, and development in-house so nothing gets lost between handoffs. The result is work that ships on time and doesn&apos;t fall apart when your traffic doubles.
+              We handle everything in-house, so nothing gets lost between handoffs. The result is work that ships on time and doesn&apos;t fall apart when your traffic doubles.
             </p>
           </ScrollReveal>
         </div>

@@ -17,7 +17,7 @@ export const walkercraftProject: StandardProject = {
     'Automated follow-up emails over days and weeks',
     'Morning recap of any leads that came in overnight',
     'The owner approves outgoing messages before they send',
-    'Custom CMS for updating pages and project photos without a developer',
+    'Custom CMS so Brett can update pages and project photos himself',
     'Analytics, SEO, and a Google Business Profile so every lead is tracked and the site surfaces in local and AI search',
   ],
   techStack: [

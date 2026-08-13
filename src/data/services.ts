@@ -6,14 +6,14 @@ export const SERVICES: Service[] = [
     id: 'product-design',
     title: 'Product Design',
     description:
-      "Interfaces shaped around how people actually think and move. We watch real behaviour and design from there, not from guesswork.",
+      'Interfaces shaped around how people think and move. We watch real behaviour and design from what we see.',
     category: 'design',
   },
   {
     id: 'brand-visual-identity',
     title: 'Brand & Visual Identity',
     description:
-      'Visual systems that hold together. Typography, color, and components that support each other. Style guides that teams actually use.',
+      'Visual systems that hold together. Typography, color, and components that support each other. Style guides your team will keep open.',
     category: 'design',
   },
   {
@@ -28,7 +28,7 @@ export const SERVICES: Service[] = [
     id: 'frontend-development',
     title: 'Frontend Development',
     description:
-      'Code that works everywhere and ages well. React, Next.js, and whatever else the project actually needs. Accessible and responsive by default.',
+      'Code that works everywhere and ages well. React, Next.js, and whatever the project calls for. Accessible and responsive by default.',
     category: 'development',
   },
   {
@@ -57,7 +57,7 @@ export const SERVICES: Service[] = [
     id: 'ai-integrations',
     title: 'AI Integrations',
     description:
-      'AI plugged into the tools you already use. Routing support tickets to the right person, drafting content from your existing data, summarizing threads so nobody has to. Practical stuff, not gimmicks.',
+      'AI plugged into the tools you already use. Think support tickets routed to the right person, or first drafts written from your own data. We skip the gimmicks.',
     category: 'automation',
   },
 ]
