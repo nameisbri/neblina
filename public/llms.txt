@@ -12,7 +12,9 @@
 - Product Strategy & Brand Consulting
 - Product Design & Creative Direction
 - Mobile App Development (React Native, Expo, iOS)
-- Technical Architecture & Implementation (Next.js, Supabase, TypeScript)
+- Technical Architecture & Implementation (Next.js, Astro, Supabase, TypeScript)
+- Client CMS so teams can edit their own sites, built in-house on Next.js and Supabase
+- Lead capture and business automation (Python, FastAPI)
 - Privacy-First Software Design
 
 ## Products
@@ -27,7 +29,7 @@
 
 ## Links
 - [Services](https://neblina.tech/#services): Product design, software development, and automation services
-- [Work](https://neblina.tech/#projects): Selected projects including Discloser, Yellow Brolly, and Maxc Pools
+- [Work](https://neblina.tech/#projects): Selected projects including Discloser, Walkercraft, Yellow Brolly, and Maxc Solutions
 - [Contact](https://neblina.tech/#contact): Start a conversation about your project
 - [Discloser](https://discloser.app): Privacy-first health status sharing app
 

@@ -42,7 +42,7 @@ export const SERVICES: Service[] = [
     id: 'full-stack-development',
     title: 'Full-Stack Development',
     description:
-      'The backend plumbing that makes everything else work. Login systems, databases, server logic. We write it clean so you\'re not rewriting it in six months.',
+      'The backend plumbing that makes everything else work. Login systems, databases, server logic. Client sites run on our own CMS, so your team can edit pages without calling us. We write it clean so you\'re not rewriting it in six months.',
     category: 'development',
   },
   // Automation Services

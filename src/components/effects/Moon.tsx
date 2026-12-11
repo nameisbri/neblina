@@ -6,7 +6,7 @@ import { useScrollPosition, useReducedMotion } from '@/hooks'
  * Decorative crescent moon element with subtle parallax effect.
  *
  * The moon serves as a visual anchor in the upper-right area of the viewport,
- * reinforcing the "blue hour" aesthetic. It features:
+ * reinforcing the "morning light" aesthetic. It features:
  *
  * 1. A soft glow effect using radial gradient
  * 2. CSS-only crescent shape using overlapping circles

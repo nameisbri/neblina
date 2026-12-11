@@ -1,6 +1,6 @@
 /**
  * Animation timing constants for consistent motion throughout the application.
- * Based on the blue hour aesthetic - smooth, ethereal transitions.
+ * Based on the morning light aesthetic - smooth, ethereal transitions.
  */
 
 // Duration constants (in seconds for Framer Motion)

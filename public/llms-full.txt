@@ -60,7 +60,7 @@ Neblina operates on core principles:
 ## Links
 - [Home](https://neblina.tech): Neblina Digital product studio homepage
 - [Services](https://neblina.tech/#services): Product design, software development, and automation services
-- [Work](https://neblina.tech/#projects): Selected projects including Discloser, Yellow Brolly, and Maxc Pools
+- [Work](https://neblina.tech/#projects): Selected projects including Discloser, Walkercraft, Yellow Brolly, and Maxc Solutions
 - [Contact](https://neblina.tech/#contact): Start a conversation about your project
 - [Discloser](https://discloser.app): Privacy-first health status sharing app
 

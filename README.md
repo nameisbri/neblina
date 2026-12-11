@@ -13,10 +13,10 @@ Neblina (Portuguese for "mist") represents our approach: helping clients navigat
 
 ## Design
 
-The site uses a "Blue Hour" visual language—the liminal moment between night and dawn when fog lifts and forms become clear. Key elements:
+The site uses a "Morning Light" visual language—the moment when the first warm light of dawn burns through fog and forms become clear. Key elements:
 
-- Dark atmospheric palette with soft indigo/violet accents
-- Serif typography (Cormorant Garamond) for headlines, clean sans-serif (Inter) for body
+- Dark atmospheric palette with soft warm amber accents
+- Serif typography (Cormorant Garamond) for headlines, clean sans-serif (DM Sans) for body
 - Subtle motion and particle effects that respect `prefers-reduced-motion`
 - Custom cursor interactions on desktop
 

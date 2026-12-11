@@ -8,9 +8,9 @@ A reference for maintaining visual consistency across the Neblina brand.
 
 **Neblina** means "mist" in Portuguese. The brand represents the journey from uncertainty to clarity—helping clients navigate complexity until the path forward becomes visible.
 
-### Visual Metaphor: The Blue Hour
+### Visual Metaphor: Morning Light Through Mist
 
-The aesthetic is inspired by the **blue hour**—that liminal moment between night and dawn when fog begins to lift and shapes emerge from shadow. This captures our positioning: we work in the spaces between, finding signal in noise.
+The aesthetic is inspired by the **first warm light of dawn**—that moment when the sun begins to burn through fog and shapes emerge from shadow, tinted amber. This captures our positioning: we work in the spaces between, finding signal in noise, guiding toward warmth and clarity.
 
 ---
 
@@ -20,30 +20,30 @@ The aesthetic is inspired by the **blue hour**—that liminal moment between nig
 
 | Name | Hex | RGB | Usage |
 |------|-----|-----|-------|
-| Deep Night | `#0f0f1e` | 15, 15, 30 | Primary background |
-| Fog Deep | `#1a1a2e` | 26, 26, 46 | Card backgrounds, elevated surfaces |
-| Fog Mid | `#374151` | 55, 65, 81 | Borders, dividers, muted elements |
-| Fog Light | `#cbd5e1` | 203, 213, 225 | Subtle highlights |
+| Deep Night | `#0f0f12` | 15, 15, 18 | Primary background |
+| Fog Deep | `#1a1a1e` | 26, 26, 30 | Card backgrounds, elevated surfaces |
+| Fog Mid | `#50505a` | 80, 80, 90 | Borders, dividers, muted elements |
+| Fog Light | `#b8b5ae` | 184, 181, 174 | Subtle highlights |
 
 ### Text Colors
 
 | Name | Hex | RGB | Usage |
 |------|-----|-----|-------|
-| Text Primary | `#f1f5f9` | 241, 245, 249 | Headlines, primary copy |
-| Text Secondary | `#94a3b8` | 148, 163, 184 | Body text, descriptions |
+| Text Primary | `#e6e2da` | 230, 226, 218 | Headlines, primary copy |
+| Text Secondary | `#8a8780` | 138, 135, 128 | Body text, descriptions |
 
 ### Accent Colors
 
 | Name | Hex | RGB | Usage |
 |------|-----|-----|-------|
-| Particle Glow | `#a5b4fc` | 165, 180, 252 | Primary accent, glows, highlights |
-| CTA Hover | `#6366f1` | 99, 102, 241 | Interactive hover states |
-| Focus Ring | `#818cf8` | 129, 140, 248 | Accessibility focus indicators |
+| Particle Glow | `#c9956b` | 201, 149, 107 | Primary accent, glows, highlights |
+| CTA Hover | `#d9a87d` | 217, 168, 125 | Interactive hover states |
+| Focus Ring | `#c9956b` | 201, 149, 107 | Accessibility focus indicators |
 
 ### Color Relationships
 
 - Backgrounds progress from **Deep Night** (darkest) through the **Fog** scale
-- Accents use soft indigo/violet tones that feel like moonlight or pre-dawn light
+- Accents use soft amber/warm tones that feel like morning light breaking through fog
 - All accent colors maintain sufficient contrast against dark backgrounds
 - Glows and particles use low opacity (10-30%) for atmospheric effect
 
@@ -58,9 +58,9 @@ The aesthetic is inspired by the **blue hour**—that liminal moment between nig
 - Character: Elegant, editorial, timeless
 - Use for: Section titles, hero text, pull quotes
 
-**Body:** Inter
+**Body:** DM Sans
 - Weights: Regular (400), Medium (500)
-- Character: Clean, readable, modern
+- Character: Clean, readable, modern with soft geometric warmth
 - Use for: Body copy, UI elements, navigation
 
 ### Type Scale
@@ -87,9 +87,10 @@ The aesthetic is inspired by the **blue hour**—that liminal moment between nig
 
 ### Glow Orbs
 
-Soft, blurred gradients that create atmospheric depth:
-- **Purple orbs:** Large, positioned at edges
-- **Blue orbs:** Medium, create focal points
+Soft, blurred gradients that create atmospheric depth. All orbs render in
+warm fog tones (`fog-light` / `fog-mid`), never saturated hues:
+- **Fog Mid orbs:** Large, positioned at edges
+- **Fog Light orbs:** Medium, create focal points
 - **Silver orbs:** Small, subtle highlights
 - Opacity range: 10-50%
 - Always use blur (blur-2xl to blur-3xl)
@@ -144,9 +145,9 @@ Soft, blurred gradients that create atmospheric depth:
 ### Photography Style
 
 - Moody, atmospheric lighting
-- Cool color temperature (blues, silvers)
+- Warm color temperature (ambers, warm greys)
 - Soft focus and depth of field
-- Natural light preferred, especially golden hour or blue hour
+- Natural light preferred, especially golden hour or first light
 - Avoid harsh shadows or high contrast
 
 ### Illustration Style
@@ -161,7 +162,7 @@ Soft, blurred gradients that create atmospheric depth:
 - Dark mode interfaces preferred
 - Generous padding and breathing room
 - Rounded corners (lg to 2xl)
-- Subtle shadows using dark blues, not pure black
+- Subtle shadows using warm dark tones, not pure black
 
 ---
 

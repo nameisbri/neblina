@@ -10,7 +10,7 @@ interface TextareaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement
 
 /**
  * Styled textarea component for forms with label and error state support.
- * Matches the blue hour theme with fog-themed backgrounds and focus states.
+ * Matches the morning light theme with fog-themed backgrounds and focus states.
  * Includes vertical resize capability.
  *
  * @example
