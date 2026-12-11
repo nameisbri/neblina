@@ -15,7 +15,7 @@ export function OrganizationJsonLd() {
     foundingDate: '2024',
     founder: {
       '@type': 'Person',
-      name: 'Gabriela Moreira',
+      name: 'Gabriela Barreira',
       jobTitle: 'Founder & Product Designer',
     },
     areaServed: {
